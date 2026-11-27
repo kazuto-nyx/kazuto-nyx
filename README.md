@@ -1,4 +1,4 @@
-[# ⚔️ KAZUTO NYX
+# ⚔️ KAZUTO NYX
 
 🎮 Gamer | 💻 Aspiring Developer | ⚡ Tech Enthusiast
 
@@ -12,23 +12,10 @@
 
 ## 🏁 Featured Project
 
-### GTA VI PC Port Race — Live Tracker V2
+### GTA VI PC Port Race — Live Tracker 
 
 Who gets GTA VI running on PC first?
 
-🔴 [**OPEN LIVE TRACKER**](https://kazuto-nyx.github.io/GTA-VI-TRACKER/)
+🔴 [**OPEN LIVE TRACKER**](https://kazuto-nyx.github.io/gta-vi-tracker/)
 
 💻 [View Source Code](https://github.com/kazuto-nyx/GTA-VI-TRACKER)
-
----
-
-## 📺 Find Me on YouTube
-
-🎬 [**KAZUTO NYX — YouTube Channel**](https://youtube.com/@kazutonyx)
-
-Gaming, live streams and more.
-
----
-
-⚔️ *The journey is just beginning.*
-](https://kazuto-nyx.github.io/gta-vi-tracker/)
