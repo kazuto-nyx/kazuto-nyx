@@ -1,16 +1,33 @@
-## Hi there 👋
+# ⚔️ KAZUTO NYX
 
-<!--
-**kazuto-nyx/kazuto-nyx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎮 Gamer | 💻 Aspiring Developer | ⚡ Tech Enthusiast
 
-Here are some ideas to get you started:
+🌱 Learning, building and leveling up.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⚔️ Mission in Progress...
+
+**The Black Swordsman ⚔️ | Lost in the void.**
+
+---
+
+## 🏁 Featured Project
+
+### GTA VI PC Port Race — Live Tracker V2
+
+Who gets GTA VI running on PC first?
+
+🔴 [**OPEN LIVE TRACKER**](https://kazuto-nyx.github.io/GTA-VI-TRACKER/)
+
+💻 [View Source Code](https://github.com/kazuto-nyx/GTA-VI-TRACKER)
+
+---
+
+## 📺 Find Me on YouTube
+
+🎬 [**KAZUTO NYX — YouTube Channel**](https://youtube.com/@kazutonyx)
+
+Gaming, live streams and more.
+
+---
+
+⚔️ *The journey is just beginning.*
