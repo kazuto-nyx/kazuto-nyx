@@ -1,4 +1,4 @@
-# ⚔️ KAZUTO NYX
+[# ⚔️ KAZUTO NYX
 
 🎮 Gamer | 💻 Aspiring Developer | ⚡ Tech Enthusiast
 
@@ -31,3 +31,4 @@ Gaming, live streams and more.
 ---
 
 ⚔️ *The journey is just beginning.*
+](https://kazuto-nyx.github.io/gta-vi-tracker/)
